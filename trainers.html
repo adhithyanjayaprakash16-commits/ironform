@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>IRONFORM | MEET OUR ELITE TRAINERS</title>
+    <meta name="description" content="Meet the elite trainers at IRONFORM. Professional coaches dedicated to pushing your performance to the next level through science and discipline." />
+    <meta property="og:title" content="IRONFORM | MEET OUR ELITE TRAINERS">
+    <meta property="og:description" content="Professional coaches dedicated to peak human performance.">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                "primary-container": "#e8202a",
+                "on-primary-container": "#140000",
+                "background": "#131313",
+                "on-background": "#e5e2e1",
+                "surface": "#131313",
+                "on-surface": "#e5e2e1",
+                "on-surface-variant": "#a0a0a0"
+              },
+              "spacing": {
+                "gutter": "24px",
+                "margin-edge": "40px",
+                "container-max": "1440px",
+                "section-padding": "120px"
+              },
+              "fontFamily": {
+                "display-xl": ["Bebas Neue"],
+                "body-md": ["Inter"]
+              }
+            }
+          }
+        }
+    </script>
+    <style>
+      .nav-link-active {
+        color: #e8202a !important;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Standardized Header -->
+<header class="fixed top-0 w-full z-[100] transition-all duration-300" id="main-header" style="background-color: rgba(0,0,0,0.9); backdrop-filter: blur(10px);">
+    <nav class="flex items-center justify-between px-margin-edge py-6 max-w-container-max mx-auto relative transition-all duration-300" id="nav-container">
+        <div class="flex-none">
+            <a href="index.html" class="block group">
+                <img alt="IRONFORM" class="h-8 object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A"/>
+            </a>
+        </div>
+        
+        <!-- Desktop Nav -->
+        <div class="hidden lg:flex flex-grow justify-center items-center gap-12 font-display-xl text-xl">
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="index.html">HOME</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="programs.html">PROGRAMS</a>
+            <a class="nav-link-active tracking-widest" href="trainers.html">TRAINERS</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="schedule.html">SCHEDULE</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="pricing.html">PRICING</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="about.html">ABOUT</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <a href="trial.html" class="hidden sm:block bg-primary-container text-on-primary-container px-6 py-2 font-display-xl text-[16px] tracking-widest active:scale-95 transition-transform duration-200 uppercase">BOOK FREE TRIAL</a>
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-btn" class="lg:hidden text-white flex items-center">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<!-- Standardized Mobile Menu Overlay -->
+<div id="mobile-overlay" class="fixed inset-0 bg-background/98 backdrop-blur-xl z-[200] transform translate-x-full transition-transform duration-500 flex flex-col items-center justify-center gap-8">
+    <button id="mobile-menu-close" class="absolute top-8 right-margin-edge text-white p-2">
+        <span class="material-symbols-outlined text-4xl">close</span>
+    </button>
+    <div class="flex flex-col items-center gap-8 font-display-xl text-4xl tracking-[0.2em]">
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="index.html">HOME</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="programs.html">PROGRAMS</a>
+        <a class="text-primary-container tracking-widest" href="trainers.html">TRAINERS</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="schedule.html">SCHEDULE</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="pricing.html">PRICING</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="about.html">ABOUT</a>
+    </div>
+    <a href="trial.html" class="mt-8 bg-primary-container text-on-primary-container px-10 py-4 font-display-xl text-2xl tracking-widest active:scale-95 transition-all uppercase">
+        BOOK FREE TRIAL
+    </a>
+</div>
+
+<main class="pt-24">
+    <!-- Trainers Section -->
+    <section class="py-section-padding px-margin-edge max-w-container-max mx-auto overflow-hidden">
+        <h1 class="font-display-xl text-7xl mb-16">OUR COACHES</h1>
+        <!-- Trainer Grid Placeholder -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <!-- Marcus Vance -->
+            <button class="view-trainer-btn text-left group" data-trainer="marcus">
+                <div class="bg-surface border border-white/5 hover:border-primary-container transition-all overflow-hidden">
+                    <div class="aspect-[3/4] bg-surface-container-high overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr2vIbEk3nvUPg7akf484g29mYbXJZ2TQrGUyFypKJQKg1Qz0MSxVuOZ7sWbMly28cWTSUsnpcu54ZtvzQS5sxuOgYwfEpXsfASDNqAbxWQ8xNFM5DW99ldCvMCl741e6im_seytttzOa5DWYxB0ARwHlxHpO8dvKBhuKOxQvNJVEi-xotTZ7-J9MUqb5DniIDDQc2non_45KbMmBExryXffuZV9NbupfUGGisQjhSrnbrBIqjeLGVggSVrR3snLj1BOmvgqCAow" alt="Marcus Vance" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display-xl text-3xl mb-1">MARCUS VANCE</h3>
+                        <p class="text-primary-container font-label-caps text-[10px] tracking-widest">STRENGTH COACH</p>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Sarah Chen -->
+            <button class="view-trainer-btn text-left group" data-trainer="sarah">
+                <div class="bg-surface border border-white/5 hover:border-primary-container transition-all overflow-hidden">
+                    <div class="aspect-[3/4] bg-surface-container-high overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuASFMg1vGVNigYaO7AQs-jDg-l62Fc1NiwBCiLzhR_-cbWg2tj7FyqEAMrqyy1EvsxpaaMm8uXZw6xYIgRcR2y_HWfyGuHbopsijy0-MD86LaN_ymuU-PWHuLtaOC2NCGSHi5clNLCbORRPxmPjr-_AYEMOr-HkwbI33nUNJs5vOVowTSLeUiU6brluk77NlTJji8r6yIgYOUIShETK4bFe1M3ZopMZuk8oiwy0uWDOqOa8p5zicjHl-992gnmapCKKAuu0rT9xSA" alt="Sarah Chen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display-xl text-3xl mb-1">SARAH CHEN</h3>
+                        <p class="text-primary-container font-label-caps text-[10px] tracking-widest">HIIT SPECIALIST</p>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Elias Thorne -->
+            <button class="view-trainer-btn text-left group" data-trainer="elias">
+                <div class="bg-surface border border-white/5 hover:border-primary-container transition-all overflow-hidden">
+                    <div class="aspect-[3/4] bg-surface-container-high overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHmqfEBZNkc1R88CwTboFeXGWg_sh_1HVsR-Y-fa2m72C85J37tjgGGXJjSjSl3ufJlLWhhrBupn4LUig1Ltr2CRmzZBZXVo11ncM4roji_XM5AkziJm6fffp2G0VmPVAgZydKP32KnFGKtwA9jFAP-tvTOtn_vW2nm4ig9MuR5mSSMYS8L4heB-Et2FB3TMzjLUxSHsMl4FH-a4vaX4n_wHJo_6lrDxE0KBKJCET11mVWmjQdAzkvWwItaPCOSktdVZP9S-Co8Q" alt="Elias Thorne" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display-xl text-3xl mb-1">ELIAS THORNE</h3>
+                        <p class="text-primary-container font-label-caps text-[10px] tracking-widest">CROSSFIT PRO</p>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Jade Morgan -->
+            <button class="view-trainer-btn text-left group" data-trainer="jade">
+                <div class="bg-surface border border-white/5 hover:border-primary-container transition-all overflow-hidden">
+                    <div class="aspect-[3/4] bg-surface-container-high overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxiHK4wk3Ym9n8ka-TMc8PxYM5w9IKf_u8b5LpabwGm4SHAV9xhZ4dBWbY2NA_O97jDiRbqzmu7vx-2RjB1lW5TrZFWQiYuQRHYux7EqhjWph6h_KodIegkt3MDVNp6aRDQQefz_Fxz6tnn1TV1_5Zdl2SKNlYjrY8qDJGDmHQ4G_LLwXuG83cjEiM7YAH8b0NHQFoIGjcx1t0w8fhquwdg5tJKfc1eJicNcaVsKXJ54gsDLYV5lw2LsPRMWWv8fFcmgPVhjZWRA" alt="Jade Morgan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display-xl text-3xl mb-1">JADE MORGAN</h3>
+                        <p class="text-primary-container font-label-caps text-[10px] tracking-widest">PERFORMANCE COACH</p>
+                    </div>
+                </div>
+            </button>
+        </div>
+    </section>
+</main>
+
+<!-- Trainer Modal -->
+<div id="trainer-modal" class="fixed inset-0 z-[200] hidden bg-black/90 backdrop-blur-md items-center justify-center p-8">
+    <div class="bg-surface max-w-2xl w-full p-10 border border-white/10 relative">
+        <button id="close-modal" class="absolute top-6 right-6"><span class="material-symbols-outlined">close</span></button>
+        <h2 id="modal-trainer-name" class="font-display-xl text-6xl mb-2"></h2>
+        <p id="modal-trainer-role" class="text-primary-container font-display-xl text-2xl mb-6"></p>
+        <p id="modal-trainer-bio" class="text-on-surface-variant mb-6"></p>
+        <ul id="modal-trainer-specialties" class="list-disc list-inside text-on-surface"></ul>
+    </div>
+</div>
+
+<!-- Standardized Footer -->
+<<footer class="bg-surface-container-lowest pt-20 pb-10 border-t border-white/5 relative overflow-hidden">
+    <div class="max-w-container-max mx-auto px-margin-edge relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+            <!-- Brand Column -->
+            <div class="flex flex-col gap-8">
+                <img alt="IRONFORM" class="h-8 w-fit object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A"/>
+                <p class="text-on-surface-variant font-body-md leading-relaxed opacity-70">
+                    The ultimate destination for those who refuse to settle. Elite equipment, world-class trainers, and a community of relentless performers.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://instagram.com/ironformofficial" target="_blank" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all group">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="https://youtube.com/ironformofficial" target="_blank" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all group">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="flex flex-col gap-8">
+                <h4 class="font-headline-md text-2xl tracking-widest text-on-surface">QUICK LINKS</h4>
+                <ul class="flex flex-col gap-4 font-label-caps text-on-surface-variant">
+                    <li><a href="index.html" class="hover:text-primary-container transition-colors">HOME</a></li>
+                    <li><a href="programs.html" class="hover:text-primary-container transition-colors">PROGRAMS</a></li>
+                    <li><a href="trainers.html" class="text-primary-container">TRAINERS</a></li>
+                    <li><a href="schedule.html" class="hover:text-primary-container transition-colors">SCHEDULE</a></li>
+                    <li><a href="pricing.html" class="hover:text-primary-container transition-colors">PRICING</a></li>
+                    <li><a href="about.html" class="hover:text-primary-container transition-colors">ABOUT</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="flex flex-col gap-8">
+                <h4 class="font-headline-md text-2xl tracking-widest text-on-surface">CONTACT INFO</h4>
+                <div class="flex flex-col gap-6 text-on-surface-variant font-body-md">
+                    <div class="flex gap-4 items-start">
+                        <span class="material-symbols-outlined text-primary-container">location_on</span>
+                        <span>123 Performance Way,<br/>Los Angeles, CA</span>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <span class="material-symbols-outlined text-primary-container">call</span>
+                        <span>+1 (800) IRONFORM</span>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <span class="material-symbols-outlined text-primary-container">mail</span>
+                        <span>info@ironform.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="flex flex-col gap-8">
+                <h4 class="font-headline-md text-2xl tracking-widest text-on-surface">NEWSLETTER</h4>
+                <p class="font-label-caps text-primary-container tracking-wider text-[10px]">GET WEEKLY TRAINING TIPS</p>
+                <form id="newsletter-form" class="flex flex-col gap-4">
+                    <div class="relative">
+                        <input type="email" required placeholder="YOUR EMAIL ADDRESS" class="w-full bg-white/5 border-none focus:ring-1 focus:ring-primary-container py-4 px-5 text-sm font-label-caps tracking-widest text-on-surface placeholder:text-on-surface-variant/40">
+                    </div>
+                    <button type="submit" class="bg-primary-container text-on-primary-container font-headline-md text-xl py-4 tracking-widest hover:bg-primary-container/90 transition-colors uppercase">
+                        Subscribe
+                    </button>
+                </form>
+                <div id="newsletter-message" class="hidden text-emerald-400 font-label-caps text-[10px] tracking-widest animate-pulse">
+                    SUBSCRIPTION SUCCESSFUL. WELCOME TO THE ELITE.
+                </div>
+            </div>
+        </div>
+
+        <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-[10px] font-label-caps text-on-surface-variant/40 tracking-[0.2em] uppercase text-center md:text-left">
+                © 2026 IRONFORM PERFORMANCE. UNCOMPROMISING EXCELLENCE.
+            </p>
+            <div class="flex gap-8 text-[10px] font-label-caps text-on-surface-variant/60 tracking-[0.2em] uppercase">
+                <a href="#" class="hover:text-primary-container transition-colors">Privacy</a>
+                <a href="#" class="hover:text-primary-container transition-colors">Terms</a>
+                <a href="mailto:info@ironform.com" class="hover:text-primary-container transition-colors">Contact</a>
+                <a href="#" class="hover:text-primary-container transition-colors">Careers</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Mobile Menu Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileOverlay = document.getElementById('mobile-overlay');
+    const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+    if (mobileMenuBtn && mobileOverlay && mobileMenuClose) {
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileOverlay.classList.remove('translate-x-full');
+            document.body.style.overflow = 'hidden';
+        });
+
+        mobileMenuClose.addEventListener('click', () => {
+            mobileOverlay.classList.add('translate-x-full');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close on link click
+        mobileOverlay.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileOverlay.classList.add('translate-x-full');
+                document.body.style.overflow = 'auto';
+            });
+        });
+    }
+
+    // Scroll Header effect
+    const header = document.getElementById('main-header');
+    const navContainer = document.getElementById('nav-container');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.style.backgroundColor = 'rgba(0, 0, 0, 0.95)';
+            navContainer.style.paddingTop = '12px';
+            navContainer.style.paddingBottom = '12px';
+        } else {
+            header.style.backgroundColor = 'rgba(0, 0, 0, 0.9)';
+            navContainer.style.paddingTop = '24px';
+            navContainer.style.paddingBottom = '24px';
+        }
+    });
+
+    // Newsletter Logic
+    const newsletterForm = document.getElementById('newsletter-form');
+    const newsletterMessage = document.getElementById('newsletter-message');
+
+    if (newsletterForm && newsletterMessage) {
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            newsletterForm.classList.add('hidden');
+            newsletterMessage.classList.remove('hidden');
+            
+            setTimeout(() => {
+                newsletterForm.reset();
+                newsletterForm.classList.remove('hidden');
+                newsletterMessage.classList.add('hidden');
+            }, 5000);
+        });
+    }
+
+    // --- TRAINER MODAL LOGIC ---
+    const trainerData = {
+        marcus: {
+            name: "MARCUS VANCE",
+            role: "Strength Coach",
+            bio: "Master of heavy compound lifting and explosive power development.",
+            specialties: ["12+ YEARS EXPERIENCE", "NATIONAL RECORD HOLDER", "CERTIFIED NUTRITIONIST"]
+        },
+        sarah: {
+            name: "SARAH CHEN",
+            role: "HIIT Specialist",
+            bio: "Specializing in metabolic conditioning and high-intensity interval training.",
+            specialties: ["OLYMPIC FINALIST", "MASTER OF KINESIOLOGY", "HIIT PROGRAM DESIGNER"]
+        },
+        elias: {
+            name: "ELIAS THORNE",
+            role: "CrossFit Pro",
+            bio: "Elite functional fitness coach with focus on performance and longevity.",
+            specialties: ["CROSSFIT GAMES VETERAN", "WEIGHTLIFTING L3", "MOBILITY SPECIALIST"]
+        },
+        jade: {
+            name: "JADE MORGAN",
+            role: "Performance Coach",
+            bio: "Expert in hypertrophy training and aesthetic physical transformation.",
+            specialties: ["PRO BODYBUILDER", "8+ YEARS ELITE COACHING", "POSTURE CORRECTION EXPERT"]
+        }
+    };
+
+    const modal = document.getElementById('trainer-modal');
+    const closeModal = document.getElementById('close-modal');
+    const modalName = document.getElementById('modal-trainer-name');
+    const modalRole = document.getElementById('modal-trainer-role');
+    const modalBio = document.getElementById('modal-trainer-bio');
+    const modalSpecialties = document.getElementById('modal-trainer-specialties');
+
+    document.querySelectorAll('.view-trainer-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const data = trainerData[btn.dataset.trainer];
+            if (data) {
+                modalName.innerText = data.name;
+                modalRole.innerText = data.role;
+                modalBio.innerText = data.bio;
+                modalSpecialties.innerHTML = data.specialties.map(s => `<li>${s}</li>`).join('');
+                
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+        });
+    });
+
+    const closeTrainerModal = () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = 'auto';
+    };
+
+    closeModal.addEventListener('click', closeTrainerModal);
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeTrainerModal();
+    });
+
+</script>
+
+</body>
+</html>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+</body>
+</html>

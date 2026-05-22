@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>IRONFORM | BUILD MUSCLE. GET FIT. TRANSFORM YOUR LIFE.</title>
+    <meta name="description" content="Los Angeles' most elite boutique gym. 18 certified coaches, 12 science-backed programs, 500+ members pushing limits daily. Claim your FREE week trial now." />
+    <meta name="keywords" content="Ironform, elite training, performance gym, Los Angeles, bodybuilding, HIIT, metabolic conditioning, boutique fitness" />
+    <meta property="og:title" content="IRONFORM | BUILD MUSCLE. GET FIT. TRANSFORM YOUR LIFE." />
+    <meta property="og:description" content="Join the most disciplined training environment in Los Angeles. Your first week is FREE." />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script class="stitch-anim-fade-in" src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#353534",
+                      "surface-dim": "#131313",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#e6c364",
+                      "secondary-fixed": "#ffe08f",
+                      "on-surface": "#e5e2e1",
+                      "surface-bright": "#3a3939",
+                      "secondary-container": "#785d00",
+                      "primary": "#ffb3ad",
+                      "error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#474746",
+                      "secondary": "#e6c364",
+                      "surface": "#131313",
+                      "error": "#ffb4ab",
+                      "surface-container-highest": "#353534",
+                      "outline-variant": "#5d3f3c",
+                      "primary-container": "#e8202a",
+                      "surface-container": "#201f1f",
+                      "inverse-on-surface": "#313030",
+                      "on-primary-fixed-variant": "#930010",
+                      "outline": "#ae8884",
+                      "on-primary": "#680008",
+                      "on-secondary": "#3d2e00",
+                      "surface-container-low": "#1c1b1b",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "surface-tint": "#ffb3ad",
+                      "inverse-primary": "#c00019",
+                      "on-secondary-container": "#fdd977",
+                      "on-tertiary-container": "#ffffff",
+                      "on-secondary-fixed": "#241a00",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "primary-fixed-dim": "#ffb3ad",
+                      "surface-container-high": "#2a2a2a",
+                      "on-error": "#690005",
+                      "primary-fixed": "#ffdad6",
+                      "tertiary-fixed": "#e5e2e1",
+                      "on-surface-variant": "#e7bdb8",
+                      "tertiary": "#c8c6c5",
+                      "on-tertiary": "#313030",
+                      "background": "#131313",
+                      "on-background": "#e5e2e1",
+                      "on-primary-container": "#140000",
+                      "tertiary-container": "#777676",
+                      "on-primary-fixed": "#410003",
+                      "on-secondary-fixed-variant": "#584400",
+                      "inverse-surface": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "margin-edge": "40px",
+                      "container-max": "1440px",
+                      "unit": "8px",
+                      "section-padding": "120px"
+              },
+              "fontFamily": {
+                      "display-xl": ["Bebas Neue"],
+                      "body-md": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-lg": ["Bebas Neue"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Bebas Neue"]
+              },
+              "fontSize": {
+                      "display-xl": ["120px", {"lineHeight": "100%", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "headline-lg": ["64px", {"lineHeight": "110%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "headline-md": ["40px", {"lineHeight": "110%", "letterSpacing": "0.02em", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+    <style>
+      .nav-link-active {
+        color: #e8202a !important;
+        font-weight: 700;
+        position: relative;
+      }
+      .nav-link-active::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: #e8202a;
+      }
+      .brushed-gold {
+        background: linear-gradient(135deg, #C9A84C 0%, #F5E6AD 50%, #C9A84C 100%);
+        -webkit-background-clip: text;
+            background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .brushed-gold-bg {
+        background: linear-gradient(135deg, #C9A84C 0%, #F5E6AD 50%, #C9A84C 100%);
+      }
+      .crimson-shutter:hover {
+        box-shadow: 0 0 20px rgba(232, 32, 42, 0.4);
+      }
+      .glass-card {
+        background: rgba(20, 20, 20, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Standardized Header -->
+<header class="fixed top-0 w-full z-[100] transition-all duration-300" id="main-header" style="background-color: rgba(0,0,0,0.9); backdrop-filter: blur(10px);">
+    <nav class="flex items-center justify-between px-margin-edge py-6 max-w-container-max mx-auto relative transition-all duration-300" id="nav-container">
+        <div class="flex-none">
+            <a href="index.html" class="block group">
+                <img alt="IRONFORM" class="h-8 object-contain group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A"/>
+            </a>
+        </div>
+        
+        <!-- Desktop Nav -->
+        <div class="hidden lg:flex flex-grow justify-center items-center gap-12 font-display-xl text-xl">
+            <a class="nav-link-active tracking-widest" href="index.html">HOME</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="programs.html">PROGRAMS</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="trainers.html">TRAINERS</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="schedule.html">SCHEDULE</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="pricing.html">PRICING</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-all duration-300 tracking-widest" href="about.html">ABOUT</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <a href="trial.html" class="hidden sm:block bg-primary-container text-on-primary-container px-6 py-2 font-display-xl text-[16px] tracking-widest active:scale-95 transition-transform duration-200 uppercase">BOOK FREE TRIAL</a>
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-btn" class="lg:hidden text-white flex items-center">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<!-- Standardized Mobile Menu Overlay -->
+<div id="mobile-overlay" class="fixed inset-0 bg-background/98 backdrop-blur-xl z-[200] transform translate-x-full transition-transform duration-500 flex flex-col items-center justify-center gap-8">
+    <button id="mobile-menu-close" class="absolute top-8 right-margin-edge text-white p-2">
+        <span class="material-symbols-outlined text-4xl">close</span>
+    </button>
+    <div class="flex flex-col items-center gap-8 font-display-xl text-4xl tracking-[0.2em]">
+        <a class="text-primary-container tracking-widest" href="index.html">HOME</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="programs.html">PROGRAMS</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="trainers.html">TRAINERS</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="schedule.html">SCHEDULE</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="pricing.html">PRICING</a>
+        <a class="text-white hover:text-primary-container transition-colors tracking-widest" href="about.html">ABOUT</a>
+    </div>
+    <a href="trial.html" class="mt-8 bg-primary-container text-on-primary-container px-10 py-4 font-display-xl text-2xl tracking-widest active:scale-95 transition-all uppercase">
+        BOOK FREE TRIAL
+    </a>
+</div>
+
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50 z-10"></div>
+<img alt="Athlete in motion" class="w-full h-full object-cover grayscale brightness-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArTJ51iMjw6EvOvJuRe_VejXrmQoEJQmaoyY35-wpTrB4lZFnsSeO55OxmgiqAgoIW_-3LmLV8sorrOudzXejMRw_jMJxGAoUXJ7Z-gQypdRPoq002bvmHoKiCFvpvVxYZIrtjAeqhWF2uGTmB5QHt_62GdYq6iEQ0WPnjb1WFdBAP-5nGclACH2jGgCGtYK9Wk--iPROqAmilIa6I1cHEm8_L2JdPmCi4Bf3soduHcGlSomBcD1jIl5R-ALHdcEDECnTn0_-wlg"/>
+</div>
+<div class="relative z-20 px-margin-edge max-w-container-max mx-auto w-full">
+<div class="max-w-4xl">
+<h1  class="font-display-xl text-[8vw] md:text-display-xl leading-[0.9] uppercase mb-8" data-aos="fade-up">
+                        BUILD MUSCLE. <br/> GET FIT. <br/> <span class="text-primary-container">TRANSFORM YOUR LIFE.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-2xl">
+                        Los Angeles' most elite boutique gym. 18 certified coaches, 12 science-backed programs, 500+ members pushing limits daily. Your first week is FREE.
+                    </p>
+<div class="flex flex-wrap gap-6">
+<a href="trial.html" class="bg-primary-container text-on-primary-container font-display-xl text-headline-md px-10 py-4 hover:shadow-[0_0_30px_rgba(232,32,42,0.4)] transition-all duration-300 uppercase tracking-wider text-center">
+                            CLAIM FREE WEEK →
+</a>
+<a href="programs.html" class="border-2 border-on-surface text-on-surface font-display-xl text-headline-md px-10 py-4 hover:bg-on-surface hover:text-background transition-all duration-300 uppercase tracking-wider text-center">
+                            EXPLORE STUDIO
+</a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-margin-edge flex gap-12 font-label-caps text-label-caps text-on-surface-variant tracking-[0.2em] uppercase">
+<div class="flex flex-col gap-1">
+<span class="text-primary-container">01</span>
+<span class="">Strength</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="">02</span>
+<span class="">Metabolic</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="">03</span>
+<span class="">Longevity</span>
+</div>
+</div>
+</section>
+
+<!-- Stats Section -->
+<section class="bg-surface py-12 border-y border-white/5 relative overflow-hidden">
+    <div class="max-w-container-max mx-auto px-margin-edge">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+            <div class="text-center" data-aos="zoom-in">
+                <div class="font-display-xl text-5xl md:text-6xl text-primary-container mb-2 stat-number" data-target="500" data-suffix="+">0</div>
+                <div class="font-label-caps text-xs tracking-widest text-on-surface-variant uppercase">Members</div>
+            </div>
+            <div class="text-center" data-aos="zoom-in" data-aos-delay="100">
+                <div class="font-display-xl text-5xl md:text-6xl text-primary-container mb-2 stat-number" data-target="18" data-suffix="">0</div>
+                <div class="font-label-caps text-xs tracking-widest text-on-surface-variant uppercase">Elite Coaches</div>
+            </div>
+            <div class="text-center" data-aos="zoom-in" data-aos-delay="200">
+                <div class="font-display-xl text-5xl md:text-6xl text-primary-container mb-2 stat-number" data-target="12" data-suffix="">0</div>
+                <div class="font-label-caps text-xs tracking-widest text-on-surface-variant uppercase">Programs</div>
+            </div>
+            <div class="text-center" data-aos="zoom-in" data-aos-delay="300">
+                <div class="font-display-xl text-5xl md:text-6xl text-primary-container mb-2 stat-number" data-target="4.9" data-suffix="★">0</div>
+                <div class="font-label-caps text-xs tracking-widest text-on-surface-variant uppercase">Rating</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Philosophy Section -->
+<section class="py-section-padding px-margin-edge max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 relative z-10">
+<h2  class="font-display-xl text-headline-lg uppercase mb-12 leading-tight" data-aos="fade-up">
+                        A BOUTIQUE APPROACH <br/> TO <span class="text-secondary-fixed">ELITE PERFORMANCE</span>
+</h2>
+<div class="space-y-8 max-w-xl">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            At IRONFORM, we believe performance is a science, not a hobby. Our facility is designed to remove every distraction, leaving only the path to your absolute potential.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant/80 border-l-2 border-primary-container pl-6 italic">
+                            "We don't just build bodies; we build systems of uncompromising discipline and calculated power."
+                        </p>
+</div>
+</div>
+<div class="md:col-span-5 relative mt-12 md:mt-0">
+<div class="relative aspect-[4/5] overflow-hidden group">
+<img alt="Performance Training" class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaiwB6khZbtM8EseSf4bwVeDqSTu4yrIYYXAgRt3W82hG9B_eyYnuHiJmX_IPIAGH8oLTR0S7ohNLtgIvFTEqmtRVL--LBRRWdHvmRk93UhpMnAcZvWHKNRcKdcz2pztWXFT8iaUOl8liDVWX-hOhRqq50su6YBRSOmbT8j7LGQEYftXfy97pxyMB84G8fEPD0TaykvUl5OcEvYNDiCmr7sXat_sqo2iyt3-OJ2kVq7uojZ7_laLkaMZFYafbzvMRDjMHFJLQLdg"/>
+<div class="absolute -bottom-6 -left-6 bg-primary-container p-8 hidden lg:block">
+<span class="font-display-xl text-headline-md text-on-primary-container uppercase">EST. 2024</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Program Highlights -->
+<section class="py-section-padding bg-surface-container-low">
+<div class="px-margin-edge max-w-container-max mx-auto mb-20">
+<div class="flex justify-between items-end">
+<h2  class="font-display-xl text-headline-lg uppercase" data-aos="fade-up">THE DISCIPLINES</h2>
+<div class="w-24 h-1 bg-primary-container mb-4"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 px-0">
+<!-- Strength -->
+<div class="group relative overflow-hidden h-[700px] border-r border-outline-variant/10">
+<img alt="STRENGTH" class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 transition-all duration-700 group-hover:scale-105 group-hover:brightness-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPVvYtx3G5kat2KhDJUvCGJIMbGJobPk9thdXD7wGW8Dxpsf-9KbLzdKEsWFrAR88OpDCnH-7ReemU6pz3tuhiDJzwbZaI5ZJPwGsNxUZU3r8lzJ-ihnYT27BZr7bPaasEv_dmbNXjhZYCNYoVLdSTjCGT7zXUUGcggwA7_eM3sZGDzHkedc4Ix_0KQSWXdMguAG3wq0kCVG2vz4asOhuIU0NL9MiloHCuxMnpAuIhAQoYq1HBceJPuh5IUtpBLzFIxtpaM1CLSA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12 w-full translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim uppercase tracking-[0.3em] mb-4 block">01 / Power</span>
+<h3  class="font-display-xl text-headline-lg text-on-surface uppercase mb-6" data-aos="fade-up">STRENGTH</h3>
+<p class="font-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 max-w-xs mb-8">
+                            Hypertrophy and absolute power training using elite-grade equipment and data-driven progression.
+                        </p>
+<div class="h-1 w-0 bg-primary-container group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<!-- HIIT -->
+<div class="group relative overflow-hidden h-[700px] border-r border-outline-variant/10">
+<img alt="HIIT" class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 transition-all duration-700 group-hover:scale-105 group-hover:brightness-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-g2Tn3OY7JUakyDjYdszaAM2krJKI0c2SbLN_VIqf6noUvvHkK3F_uQJihSB2HuYh2XxR43yOQ2vd3NKOrnCHZO93ivResGoWJYLdQxe5to1QFNzQ7qWnvf0-NDgV3X01kGCzqD16M6pjf6wlGgQIsIel6pmdjzeOP8ta1qXPLNG2rLhS_FNDn8G0OQ-Ap2F3w-lZbjQ-T09Xo4PBEvsEo82SLcppO7hhvoIdba3FFvEsZvA5o1lrftF5hRX32odGtxKuX19Vcg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12 w-full translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+<span class="font-label-caps text-label-caps text-primary-container uppercase tracking-[0.3em] mb-4 block">02 / Capacity</span>
+<h3  class="font-display-xl text-headline-lg text-on-surface uppercase mb-6" data-aos="fade-up">HIIT</h3>
+<p class="font-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 max-w-xs mb-8">
+                            Metabolic conditioning designed to push the human cardiovascular system to its absolute limits.
+                        </p>
+<div class="h-1 w-0 bg-primary-container group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<!-- RECOVERY -->
+<div class="group relative overflow-hidden h-[700px]">
+<img alt="RECOVERY" class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 transition-all duration-700 group-hover:scale-105 group-hover:brightness-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQin3zGJbS_le2p-pDRHUa9KtiPqEWIfIwGx7TLKwStlx_iveWy2G2n0qeV4F0DcQwSAEBBVURoOzjRRhydhB3E2qZbiP_8zbF7oW0V-mUOkGRNdprIBH-_5gsj74QWjGbVWi-gVPq1-zTEoBfSOvYswgyrWqs3Xbb9Exj1tpLSL9aadPobQve8mvudYqTF8oAagZfKWM0cOHLJKEXEQHQrmJ-iHRV_Gh9qO91fgoFG3gbXXd4w6kxQMQ0meLsEoNZrSI06h11qg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12 w-full translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-[0.3em] mb-4 block">03 / Longevity</span>
+<h3  class="font-display-xl text-headline-lg text-on-surface uppercase mb-6" data-aos="fade-up">RECOVERY</h3>
+<p class="font-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 max-w-xs mb-8">
+                            Infrared saunas, cold plunge, and mobility protocols to ensure you perform at 100% every single day.
+                        </p>
+<div class="h-1 w-0 bg-secondary-fixed group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Premium Membership CTA -->
+<section class="py-section-padding relative overflow-hidden bg-surface-container-lowest">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-secondary-fixed/5 to-transparent"></div>
+<div class="px-margin-edge max-w-container-max mx-auto relative z-10">
+<div class="border-2 border-secondary-fixed/30 p-12 md:p-24 flex flex-col items-center text-center">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" data-weight="fill">verified</span>
+<span class="font-label-caps text-label-caps text-secondary-fixed tracking-[0.5em] uppercase">THE GOLD STANDARD</span>
+</div>
+<h2  class="font-display-xl text-display-xl md:text-[140px] uppercase leading-[0.8] mb-12" data-aos="fade-up">
+                        BLACK <br/> <span class="text-secondary-fixed">EDITION</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-16">
+                        Limited to 100 individuals. Our Black Edition membership provides 24/7 access, private performance coaching, and unlimited recovery suite utilization.
+                    </p>
+<div class="flex flex-col md:flex-row gap-gutter w-full max-w-lg">
+<a href="trial.html?tier=black" class="flex-1 bg-secondary-fixed text-on-secondary-fixed font-display-xl text-headline-md py-6 tracking-widest hover:brightness-110 transition-all uppercase text-center">
+                            APPLY FOR ACCESS
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Locations Section -->
+<section class="py-section-padding px-margin-edge max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div>
+<h2  class="font-display-xl text-headline-lg uppercase mb-8" data-aos="fade-up">FIND THE FORGE</h2>
+<div class="space-y-8">
+<div class="group cursor-pointer">
+<h3  class="font-display-xl text-headline-md uppercase text-on-surface group-hover:text-primary-container transition-colors" data-aos="fade-up">THE FOUNDRY / LONDON</h3>
+<p class="font-body-md text-on-surface-variant">12 Curtain Road, Shoreditch, EC2A 3NQ</p>
+</div>
+<div class="group cursor-pointer">
+<h3  class="font-display-xl text-headline-md uppercase text-on-surface group-hover:text-primary-container transition-colors" data-aos="fade-up">THE HUB / NEW YORK</h3>
+<p class="font-body-md text-on-surface-variant">245 W 17th St, Chelsea, NY 10011</p>
+</div>
+</div>
+</div>
+<div class="h-[400px] bg-surface-container-high relative overflow-hidden rounded-xl">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.43232143003!2d-0.0818222842294!3d51.523689979637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761cb10f0f0f0f%3A0x0f0f0f0f0f0f0f0f!2s12%20Curtain%20Rd%2C%20London%20EC2A%203NQ%2C%20UK!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" 
+        width="100%" 
+        height="100%" 
+        style="border:0; filter: grayscale(1) invert(0.92) contrast(1.2);" 
+        allowfullscreen="" 
+        loading="lazy"
+    ></iframe>
+</div>
+</div>
+</section>
+<!-- Testimonials Section (Merged from SCREEN_17) -->
+<section class="red-noise py-section-padding overflow-hidden border-t border-surface-variant/20">
+<div class="max-w-container-max mx-auto px-margin-edge w-full">
+<!-- Section Title -->
+<div class="mb-16 text-center md:text-left">
+<h2  class="font-display-xl text-headline-lg md:text-display-xl text-on-surface mb-2" data-aos="fade-up">REAL RESULTS.</h2>
+<h2  class="font-display-xl text-headline-lg md:text-display-xl text-primary-container leading-none" data-aos="fade-up">REAL PEOPLE.</h2>
+</div>
+<!-- Testimonial Grid -->
+<div class="flex flex-col gap-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter overflow-x-auto md:overflow-visible pb-8 snap-x snap-mandatory no-scrollbar">
+<!-- Card 1 -->
+<div class="testimonial-card p-10 flex flex-col items-start gap-6 min-w-[85vw] md:min-w-0 snap-center transition-transform hover:-translate-y-2 duration-500">
+<div class="flex items-center gap-4">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-primary-container p-1 bg-surface">
+<img alt="Member Portrait" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2EFm1lxze_yVqKdbMmBNLI1fVqKTHqhv9LWCKQBTLMqz3gq_ThhfS5ZtX5JjYE7twsnBqFub7-GVcjnc-E9-ezmunHJd3M_mq0f41sgENtn2UbqbzdhXsCzXHkRHPDQ4izrFuSFkDCyViicZ-RtLBsMcuAjptaaGvlDOJZ9LE_Ht7gr9puIMxBzU3lqRm04YfmJo-wup6x8iVEhSVnBLZm3ib5u2bzH4XH9QelLnu2wKIH2finPpi7h9dsIt__k7eYhgfqNGB3Q"/>
+</div>
+<div>
+<h4  class="font-headline-md text-[28px] text-on-surface" data-aos="fade-up">MARCUS VANCE</h4>
+<span class="font-label-caps text-label-caps membership-badge">ELITE MEMBER</span>
+</div>
+</div>
+<div class="flex gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic leading-relaxed">
+                        "IRONFORM transformed not just my physique, but my entire mindset. The community is elite and the environment demands your absolute best every single day."
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="testimonial-card p-10 flex flex-col items-start gap-6 min-w-[85vw] md:min-w-0 snap-center transition-transform hover:-translate-y-2 duration-500">
+<div class="flex items-center gap-4">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-primary-container p-1 bg-surface">
+<img alt="Member Portrait" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZxI4VX3xyFqLRER6Mh7AdMm0ScdstJ2GFlC3trqSUUiwXOc2fKgb0JXGXl1sRxrpskjcMwZuGkRTRqBbRpKwxSuIT1mabNz4XqVum2eO72V3ksgfU9xAD7DoQ2uyX3qukCnLYgBBjgpmTrUJYymRHq9cUahtke0_TvWPrlirVLtd-f_nFLQTTUAmK0Bm_u0L1cMUYk_hxHfp2pdsMOCj084dwV7pfTNspBO_G1BCTPbOCZ0XvSYO76QB94G4DGiAqGuAGzNLeGw"/>
+</div>
+<div>
+<h4  class="font-headline-md text-[28px] text-on-surface" data-aos="fade-up">ELARA KANE</h4>
+<span class="font-label-caps text-label-caps membership-badge">PRO MEMBER</span>
+</div>
+</div>
+<div class="flex gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic leading-relaxed">
+                        "The precision of the coaching here is unmatched. I've been to many boutique gyms, but IRONFORM is the only place that truly understands high-performance training."
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="testimonial-card p-10 flex flex-col items-start gap-6 min-w-[85vw] md:min-w-0 snap-center transition-transform hover:-translate-y-2 duration-500">
+<div class="flex items-center gap-4">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-primary-container p-1 bg-surface">
+<img alt="Member Portrait" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs8o9Z-4IaGvb5TDHLzF3f3z0E17lgMWP92E5M61wujDxzIRcnydrRrsONSiXROURO6oQ9ZHJ7k_cCeyYtWifVt6zyfSfM-oi6YmU2LIUffAt_Ubge88jKktehWaHbHuI1y2hPNRe9f7eSvjVLdPLHOW2Ey1i11ErjgHEMLSzJw_0GEymCpiB33Bm1Bv8xK7Nt8yB1nyUaV9p8uu1cvg7Z8kX5Qv6UOaKHW76lP5AXrJVkMiXo0ZPv1cFpy0PB2ZdAU5bqfzZtRA"/>
+</div>
+<div>
+<h4  class="font-headline-md text-[28px] text-on-surface" data-aos="fade-up">DAVID CHASE</h4>
+<span class="font-label-caps text-label-caps membership-badge">ELITE MEMBER</span>
+</div>
+</div>
+<div class="flex gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic leading-relaxed">
+                        "Training at IRONFORM is a ritual. Every session feels like an event. It’s more than a gym; it’s where champions are forged through discipline."
+                    </p>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="mt-8 border-t border-surface-variant/30 pt-16">
+<div class="flex flex-wrap justify-center md:justify-between items-center gap-12 opacity-40 grayscale">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl">google</span>
+<span class="font-headline-md text-2xl tracking-tighter">Google Reviews</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl">photo_camera</span>
+<span class="font-headline-md text-2xl tracking-tighter">Instagram</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl">verified</span>
+<span class="font-headline-md text-2xl tracking-tighter">Trustpilot</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl">award_star</span>
+<span class="font-headline-md text-2xl tracking-tighter">Gold Standard</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Free Trial Conversion Section -->
+<section class="bg-primary-container py-section-padding relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 mix-blend-overlay">
+<img alt="Texture" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwuLBfOKOrKfQFyCLcyDu08ZJCsIyik9eRZVfIh9oEhUSIiuBFRZsgBE9V8IshEO_P45lGotVenJwfAdbHflZ6F7ttzJNnm9kYBDjXcxYzLpu6vQlSoEDfp9l0iZK5zJ3RkYNJkLMFAFeI75XL_PQzdjydb0AXeWWqQoFWqyPfShXVRs2_GmyU01Ln_OC25QbZCshPl2IgWZ9uKZuXHW-Hu9O78ouwS6vNSmIcxT4Xlb5ybgCIqqotggThLCA2VnZJl1sslY7Bxg"/>
+</div>
+<div class="px-margin-edge max-w-container-max mx-auto relative z-10 text-center">
+<div class="inline-block px-6 py-2 border-2 border-on-primary-container mb-8">
+<span class="font-label-caps text-label-caps text-on-primary-container tracking-[0.4em] uppercase">LIMITED TIME OFFER</span>
+</div>
+<h2  class="font-display-xl text-[12vw] md:text-display-xl text-on-primary-container leading-none uppercase mb-4" data-aos="fade-up">
+      YOUR FIRST WEEK <br/> <span class="opacity-70">IS FREE.</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container/80 max-w-2xl mx-auto mb-16">
+      Experience the uncompromising standards of IRONFORM without commitment. Seven days of elite performance engineering.
+    </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-8">
+<a href="pricing.html" class="bg-black text-white font-display-xl text-headline-md px-16 py-6 hover:bg-zinc-900 transition-all duration-300 uppercase tracking-widest text-center">
+        CLAIM YOUR FREE TRIAL
+      </a>
+<div class="flex items-center gap-4 text-on-primary-container">
+<span class="font-label-caps text-label-caps">ONLY 12 SLOTS REMAINING THIS MONTH</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-section-padding bg-surface border-t border-white/5">
+    <div class="max-w-container-max mx-auto px-margin-edge">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <div data-aos="fade-right">
+                <h2 class="font-display-xl text-headline-lg uppercase mb-8">GET IN <span class="text-primary-container">TOUCH</span></h2>
+                <p class="font-body-lg text-on-surface-variant mb-12 max-w-lg">
+                    Have questions about our programs, memberships, or elite coaching? Reach out and our team will get back to you within 24 hours.
+                </p>
+                
+                <div class="space-y-8">
+                    <div class="flex items-center gap-6 group">
+                        <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-primary-container transition-colors duration-300">
+                            <span class="material-symbols-outlined text-primary-container group-hover:text-on-primary-container transition-colors">call</span>
+                        </div>
+                        <div>
+                            <p class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest mb-1">Phone</p>
+                            <p class="font-display-xl text-2xl text-on-surface tracking-widest">+1 (800) IRONFORM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-6 group">
+                        <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-primary-container transition-colors duration-300">
+                            <span class="material-symbols-outlined text-primary-container group-hover:text-on-primary-container transition-colors">mail</span>
+                        </div>
+                        <div>
+                            <p class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest mb-1">Email</p>
+                            <p class="font-display-xl text-2xl text-on-surface tracking-widest">INFO@IRONFORM.COM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-6 group">
+                        <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-primary-container transition-colors duration-300">
+                            <span class="material-symbols-outlined text-primary-container group-hover:text-on-primary-container transition-colors">location_on</span>
+                        </div>
+                        <div>
+                            <p class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest mb-1">Location</p>
+                            <p class="font-display-xl text-2xl text-on-surface tracking-widest">123 PERFORMANCE WAY, LA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card p-10 rounded-2xl" data-aos="fade-left">
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Full Name</label>
+                            <input type="text" required class="w-full bg-white/5 border border-white/10 p-4 font-body-md text-on-surface focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Email Address</label>
+                            <input type="email" required class="w-full bg-white/5 border border-white/10 p-4 font-body-md text-on-surface focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Interest</label>
+                        <select class="w-full bg-white/5 border border-white/10 p-4 font-body-md text-on-surface focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all appearance-none">
+                            <option value="strength" class="bg-surface">Strength & Power</option>
+                            <option value="metabolic" class="bg-surface">Metabolic Conditioning</option>
+                            <option value="recovery" class="bg-surface">Recovery Suite</option>
+                            <option value="membership" class="bg-surface">Membership Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Message</label>
+                        <textarea rows="4" required class="w-full bg-white/5 border border-white/10 p-4 font-body-md text-on-surface focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary-container text-on-primary-container font-display-xl text-xl py-5 tracking-widest hover:brightness-110 active:scale-95 transition-all uppercase">
+                        SEND MESSAGE
+                    </button>
+                    <div id="contact-success" class="hidden text-emerald-400 font-label-caps text-sm text-center tracking-widest animate-pulse mt-4">
+                        MESSAGE SENT. OUR TEAM WILL CONTACT YOU SHORTLY.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-black w-full pt-20 pb-10 border-t border-white/5">
+    <div class="max-w-container-max mx-auto px-margin-edge">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+            <!-- Branding -->
+            <div class="flex flex-col gap-6">
+                <img alt="IRONFORM" class="h-8 w-fit" src="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A"/>
+                <p class="font-body-md text-on-surface-variant italic">Train Hard. Live Strong.</p>
+                <div class="flex gap-4">
+                    <a href="https://instagram.com/ironformofficial" target="_blank" class="w-10 h-10 flex items-center justify-center border border-white/10 hover:border-primary transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.332 3.608 1.308.975.975 1.245 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.332 2.633-1.308 3.608-.975.975-2.242 1.245-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.332-3.608-1.308-.975-.975-1.245-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.332-2.633 1.308-3.608.975-.975 2.242-1.245 3.608-1.308 1.266-.058 1.646-.07 4.85-.07zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.058-1.281.072-1.689.072-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                    </a>
+                    <a href="https://youtube.com/ironformofficial" target="_blank" class="w-10 h-10 flex items-center justify-center border border-white/10 hover:border-primary transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <!-- Quick Links -->
+            <div>
+                <h4 class="font-display-xl text-2xl uppercase tracking-widest mb-8">Quick Links</h4>
+                <ul class="flex flex-col gap-4 font-label-caps text-on-surface-variant">
+                    <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="programs.html" class="hover:text-primary transition-colors">Programs</a></li>
+                    <li><a href="trainers.html" class="hover:text-primary transition-colors">Trainers</a></li>
+                    <li><a href="schedule.html" class="hover:text-primary transition-colors">Schedule</a></li>
+                    <li><a href="pricing.html" class="hover:text-primary transition-colors">Pricing</a></li>
+                    <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div>
+                <h4 class="font-display-xl text-2xl uppercase tracking-widest mb-8">Contact Info</h4>
+                <div class="flex flex-col gap-6 font-body-md text-on-surface-variant">
+                    <div class="flex gap-4 items-start">
+                        <span class="material-symbols-outlined text-primary">location_on</span>
+                        <span>123 Performance Way, Los Angeles, CA</span>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <span class="material-symbols-outlined text-primary">call</span>
+                        <span>+1 (800) IRONFORM</span>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <span class="material-symbols-outlined text-primary">mail</span>
+                        <span>info@ironform.com</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Newsletter -->
+            <div>
+                <h4 class="font-display-xl text-2xl uppercase tracking-widest mb-8">Newsletter</h4>
+                <p class="font-label-caps text-primary mb-6 text-xs">GET WEEKLY TRAINING TIPS</p>
+                <form id="newsletter-form" class="flex flex-col gap-4">
+                    <input type="email" required placeholder="YOUR EMAIL ADDRESS" class="bg-white/5 border-none p-4 font-label-caps text-on-surface focus:ring-1 focus:ring-primary-container text-xs tracking-widest">
+                    <button type="submit" class="bg-primary-container text-on-primary-container font-display-xl py-4 tracking-widest hover:brightness-110 active:scale-95 transition-all uppercase">SUBSCRIBE</button>
+                    <div id="newsletter-success" class="hidden text-emerald-400 font-label-caps text-[10px] tracking-widest animate-pulse mt-2">
+                        SUCCESS. WELCOME TO THE ELITE.
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">
+                © 2026 IRONFORM PERFORMANCE. UNCOMPROMISING EXCELLENCE.
+            </div>
+            <div class="flex gap-8 font-label-caps text-[10px] text-on-surface-variant">
+                <a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a>
+                <a href="terms.html" class="hover:text-primary transition-colors">Terms</a>
+                <a href="careers.html" class="hover:text-primary transition-colors">Careers</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Mobile Menu Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileOverlay = document.getElementById('mobile-overlay');
+    const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+    if (mobileMenuBtn && mobileOverlay && mobileMenuClose) {
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileOverlay.classList.remove('translate-x-full');
+            document.body.style.overflow = 'hidden';
+        });
+
+        mobileMenuClose.addEventListener('click', () => {
+            mobileOverlay.classList.add('translate-x-full');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close on link click
+        mobileOverlay.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileOverlay.classList.add('translate-x-full');
+                document.body.style.overflow = 'auto';
+            });
+        });
+    }
+
+    // Scroll Header effect
+    const header = document.getElementById('main-header');
+    const navContainer = document.getElementById('nav-container');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.style.backgroundColor = 'rgba(0, 0, 0, 0.95)';
+            navContainer.style.paddingTop = '12px';
+            navContainer.style.paddingBottom = '12px';
+        } else {
+            header.style.backgroundColor = 'rgba(0, 0, 0, 0.9)';
+            navContainer.style.paddingTop = '24px';
+            navContainer.style.paddingBottom = '24px';
+        }
+    });
+
+    // Stats Counter Animation
+    const observerOptions = { threshold: 0.5 };
+    const statsObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const el = entry.target;
+                const target = parseFloat(el.dataset.target);
+                const suffix = el.dataset.suffix || '';
+                let count = 0;
+                const duration = 2000;
+                const steps = 80;
+                const inc = target / steps;
+                const interval = duration / steps;
+
+                const timer = setInterval(() => {
+                    count += inc;
+                    if (count >= target) {
+                        el.textContent = (target % 1 === 0 ? target : target.toFixed(1)) + suffix;
+                        clearInterval(timer);
+                    } else {
+                        el.textContent = (count % 1 === 0 ? Math.floor(count) : count.toFixed(1)) + suffix;
+                    }
+                }, interval);
+                observer.unobserve(el);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.stat-number').forEach(el => statsObserver.observe(el));
+
+    // Newsletter Functionality
+    const newsletterForm = document.getElementById('newsletter-form');
+    const newsletterSuccess = document.getElementById('newsletter-success');
+    if (newsletterForm && newsletterSuccess) {
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const input = this.querySelector('input');
+            const button = this.querySelector('button');
+            
+            button.textContent = 'SUBSCRIBED';
+            button.disabled = true;
+            input.disabled = true;
+            newsletterSuccess.classList.remove('hidden');
+            
+            setTimeout(() => {
+                button.textContent = 'SUBSCRIBE';
+                button.disabled = false;
+                input.disabled = false;
+                input.value = '';
+                newsletterSuccess.classList.add('hidden');
+            }, 5000);
+        });
+    }
+
+    // Contact Form Functionality
+    const contactForm = document.getElementById('contact-form');
+    const contactSuccess = document.getElementById('contact-success');
+    if (contactForm && contactSuccess) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const button = this.querySelector('button');
+            const inputs = this.querySelectorAll('input, textarea, select');
+            
+            button.textContent = 'SENT';
+            button.disabled = true;
+            inputs.forEach(i => i.disabled = true);
+            contactSuccess.classList.remove('hidden');
+            
+            setTimeout(() => {
+                button.textContent = 'SEND MESSAGE';
+                button.disabled = false;
+                inputs.forEach(i => {
+                    i.disabled = false;
+                    if(i.tagName !== 'SELECT') i.value = '';
+                });
+                contactSuccess.classList.add('hidden');
+            }, 5000);
+        });
+    }
+</script>
+
+</body></html>

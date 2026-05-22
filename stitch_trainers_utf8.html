@@ -1,0 +1,358 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "surface-tint": "#ffb3ad",
+                  "on-primary-fixed-variant": "#930010",
+                  "secondary-fixed": "#ffe08f",
+                  "outline-variant": "#5d3f3c",
+                  "on-tertiary-fixed-variant": "#474746",
+                  "on-error": "#690005",
+                  "tertiary": "#c8c6c5",
+                  "primary": "#ffb3ad",
+                  "on-secondary-container": "#fdd977",
+                  "secondary": "#e6c364",
+                  "surface-variant": "#353534",
+                  "surface-container-low": "#1c1b1b",
+                  "primary-container": "#e8202a",
+                  "background": "#131313",
+                  "outline": "#ae8884",
+                  "on-secondary-fixed-variant": "#584400",
+                  "on-primary": "#680008",
+                  "inverse-surface": "#e5e2e1",
+                  "surface": "#131313",
+                  "primary-fixed-dim": "#ffb3ad",
+                  "on-primary-fixed": "#410003",
+                  "tertiary-container": "#777676",
+                  "on-secondary": "#3d2e00",
+                  "error-container": "#93000a",
+                  "primary-fixed": "#ffdad6",
+                  "surface-bright": "#3a3939",
+                  "on-error-container": "#ffdad6",
+                  "secondary-fixed-dim": "#e6c364",
+                  "on-tertiary-fixed": "#1c1b1b",
+                  "tertiary-fixed-dim": "#c8c6c5",
+                  "surface-container-high": "#2a2a2a",
+                  "error": "#ffb4ab",
+                  "on-secondary-fixed": "#241a00",
+                  "tertiary-fixed": "#e5e2e1",
+                  "surface-container-lowest": "#0e0e0e",
+                  "surface-container-highest": "#353534",
+                  "on-surface-variant": "#e7bdb8",
+                  "surface-container": "#201f1f",
+                  "inverse-primary": "#c00019",
+                  "on-tertiary": "#313030",
+                  "on-surface": "#e5e2e1",
+                  "on-background": "#e5e2e1",
+                  "on-tertiary-container": "#ffffff",
+                  "on-primary-container": "#140000",
+                  "inverse-on-surface": "#313030",
+                  "secondary-container": "#785d00",
+                  "surface-dim": "#131313"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "margin-edge": "40px",
+                  "container-max": "1440px",
+                  "section-padding": "120px",
+                  "unit": "8px",
+                  "gutter": "24px"
+          },
+          "fontFamily": {
+                  "display-xl": ["Bebas Neue"],
+                  "body-md": ["Inter"],
+                  "label-caps": ["Inter"],
+                  "headline-md": ["Bebas Neue"],
+                  "headline-lg": ["Bebas Neue"],
+                  "body-lg": ["Inter"]
+          },
+          "fontSize": {
+                  "display-xl": ["120px", {"lineHeight": "100%", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                  "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400"}],
+                  "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                  "headline-md": ["40px", {"lineHeight": "110%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                  "headline-lg": ["64px", {"lineHeight": "110%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .custom-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell -->
+<header class="bg-black fixed top-0 w-full z-50 border-b border-white/10">
+<div class="flex justify-between items-center px-margin-edge py-4 max-w-container-max mx-auto w-full relative h-20 bg-black"><!-- Left: Logo -->
+<div class="flex-none w-[200px]">
+<a href="#">
+<img alt="IRONFORM" class="h-8 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A"/>
+</a>
+</div>
+<!-- Center: Navigation Links -->
+<nav class="flex-1 flex justify-center items-center gap-8">
+<a class="text-on-surface-variant font-display text-lg tracking-wider hover:text-primary-container transition-all duration-300" href="#">HOME</a>
+<a class="text-on-surface-variant font-display text-lg tracking-wider hover:text-primary-container transition-all duration-300" href="#">PROGRAMS</a>
+<a class="text-primary-container font-display text-lg tracking-wider border-b-2 border-primary-container pb-1" href="#">TRAINERS</a>
+<a class="text-on-surface-variant font-display text-lg tracking-wider hover:text-primary-container transition-all duration-300" href="#">SCHEDULE</a>
+<a class="text-on-surface-variant font-display text-lg tracking-wider hover:text-primary-container transition-all duration-300" href="#">PRICING</a>
+<a class="text-on-surface-variant font-display text-lg tracking-wider hover:text-primary-container transition-all duration-300" href="#">ABOUT</a>
+</nav>
+<!-- Right: CTA -->
+<div class="flex-none w-[200px] flex justify-end">
+<button class="bg-primary-container text-white px-6 py-2 font-display text-xl tracking-widest hover:brightness-110 active:scale-95 transition-all duration-200">
+    JOIN NOW
+  </button>
+</div></div>
+</header>
+<main class="pt-24">
+<!-- Trainers Section -->
+<section class="py-section-padding px-margin-edge max-w-container-max mx-auto overflow-hidden">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-gutter">
+<div class="max-w-2xl">
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-4">TRAINED BY THE BEST</h1>
+<p class="text-on-surface-variant font-body-lg">Every coach at IRONFORM is a certified specialist, not just a gym employee. We scout the world for elite performance experts dedicated to your evolution.</p>
+</div>
+<div class="hidden md:block">
+<a class="text-primary-container font-headline-md text-headline-md flex items-center gap-2 group" href="#">
+            MEET ALL TRAINERS 
+            <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Trainers Grid / Carousel -->
+<div class="flex md:grid md:grid-cols-4 gap-gutter overflow-x-auto custom-scrollbar pb-8 -mx-margin-edge px-margin-edge md:mx-0 md:px-0">
+<!-- Trainer Card 1 -->
+<div class="min-w-[300px] md:min-w-0 group relative overflow-hidden bg-surface-container-lowest border border-outline-variant/10">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 transition-transform duration-700 group-hover:scale-110" data-alt="A striking black and white high-contrast portrait of a male strength coach with a focused, intense expression. He is wearing minimalist athletic gear against a dark, industrial gym background with subtle shadows. The lighting is dramatic and cinematic, highlighting muscle definition and texture to evoke a sense of professional excellence and athletic power in the IRONFORM style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr2vIbEk3nvUPg7akf484g29mYbXJZ2TQrGUyFypKJQKg1Qz0MSxVuOZ7sWbMly28cWTSUsnpcu54ZtvzQS5sxuOgYwfEpXsfASDNqAbxWQ8xNFM5DW99ldCvMCl741e6im_seytttzOa5DWYxB0ARwHlxHpO8dvKBhuKOxQvNJVEi-xotTZ7-J9MUqb5DniIDDQc2non_45KbMmBExryXffuZV9NbupfUGGisQjhSrnbrBIqjeLGVggSVrR3snLj1BOmvgqCAow"/>
+<!-- Red Overlay on Hover -->
+<div class="absolute inset-0 bg-primary-container/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center p-8 text-center">
+<span class="font-headline-md text-white mb-6">ACHIEVEMENTS</span>
+<ul class="space-y-4 text-white font-label-caps tracking-widest">
+<li class="border-b border-white/20 pb-2">12+ YEARS EXPERIENCE</li>
+<li class="border-b border-white/20 pb-2">NATIONAL RECORD HOLDER</li>
+<li class="pb-2">CERTIFIED NUTRITIONIST</li>
+</ul>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary text-on-secondary font-label-caps text-[10px] px-2 py-1 tracking-widest uppercase">Strength Coach</span>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">add_box</span>
+</a>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">MARCUS VANCE</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-1">Master of heavy compound lifting and explosive power development.</p>
+</div>
+</div>
+<!-- Trainer Card 2 -->
+<div class="min-w-[300px] md:min-w-0 group relative overflow-hidden bg-surface-container-lowest border border-outline-variant/10">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 transition-transform duration-700 group-hover:scale-110" data-alt="A high-contrast black and white cinematic portrait of a female fitness coach in a dark, luxury gym setting. She has an athletic build and a confident posture, with soft light falling on her profile to create deep shadows and bright highlights. The aesthetic is modern and aggressive, fitting the elite performance vibe of the IRONFORM brand with a focus on disciplined athleticism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASFMg1vGVNigYaO7AQs-jDg-l62Fc1NiwBCiLzhR_-cbWg2tj7FyqEAMrqyy1EvsxpaaMm8uXZw6xYIgRcR2y_HWfyGuHbopsijy0-MD86LaN_ymuU-PWHuLtaOC2NCGSHi5clNLCbORRPxmPjr-_AYEMOr-HkwbI33nUNJs5vOVowTSLeUiU6brluk77NlTJji8r6yIgYOUIShETK4bFe1M3ZopMZuk8oiwy0uWDOqOa8p5zicjHl-992gnmapCKKAuu0rT9xSA"/>
+<div class="absolute inset-0 bg-primary-container/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center p-8 text-center">
+<span class="font-headline-md text-white mb-6">ACHIEVEMENTS</span>
+<ul class="space-y-4 text-white font-label-caps tracking-widest">
+<li class="border-b border-white/20 pb-2">OLYMPIC FINALIST</li>
+<li class="border-b border-white/20 pb-2">MASTER OF KINESIOLOGY</li>
+<li class="pb-2">HIIT PROGRAM DESIGNER</li>
+</ul>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary text-on-secondary font-label-caps text-[10px] px-2 py-1 tracking-widest uppercase">HIIT Specialist</span>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">add_box</span>
+</a>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">SARAH CHEN</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-1">Specializing in metabolic conditioning and high-intensity interval training.</p>
+</div>
+</div>
+<!-- Trainer Card 3 -->
+<div class="min-w-[300px] md:min-w-0 group relative overflow-hidden bg-surface-container-lowest border border-outline-variant/10">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 transition-transform duration-700 group-hover:scale-110" data-alt="Close-up black and white portrait of a muscular male trainer with a determined expression, standing in a dark training environment. Strong directional lighting creates an edgy, dramatic look, emphasizing the high-performance culture of IRONFORM. The background features blurred gym equipment, adding to the cinematic and premium feel of the elite trainer profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHmqfEBZNkc1R88CwTboFeXGWg_sh_1HVsR-Y-fa2m72C85J37tjgGGXJjSjSl3ufJlLWhhrBupn4LUig1Ltr2CRmzZBZXVo11ncM4roji_XM5AkziJm6fffp2G0VmPVAgZydKP32KnFGKtwA9jFAP-tvTOtn_vW2nm4ig9MuR5mSSMYS8L4heB-Et2FB3TMzjLUxSHsMl4FH-a4vaX4n_wHJo_6lrDxE0KBKJCET11mVWmjQdAzkvWwItaPCOSktdVZP9S-Co8Q"/>
+<div class="absolute inset-0 bg-primary-container/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center p-8 text-center">
+<span class="font-headline-md text-white mb-6">ACHIEVEMENTS</span>
+<ul class="space-y-4 text-white font-label-caps tracking-widest">
+<li class="border-b border-white/20 pb-2">CROSSFIT GAMES VETERAN</li>
+<li class="border-b border-white/20 pb-2">WEIGHTLIFTING L3</li>
+<li class="pb-2">MOBILITY SPECIALIST</li>
+</ul>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary text-on-secondary font-label-caps text-[10px] px-2 py-1 tracking-widest uppercase">CrossFit Pro</span>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">add_box</span>
+</a>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">ELIAS THORNE</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-1">Elite functional fitness coach with focus on performance and longevity.</p>
+</div>
+</div>
+<!-- Trainer Card 4 -->
+<div class="min-w-[300px] md:min-w-0 group relative overflow-hidden bg-surface-container-lowest border border-outline-variant/10">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 transition-transform duration-700 group-hover:scale-110" data-alt="Dramatic black and white photograph of a professional female performance coach in a dark studio. She is captured in a moment of calm focus, with sharp lighting defining her athletic physique. The image uses deep blacks and brilliant whites to create a cinematic atmosphere that represents the uncompromising excellence and luxury performance aesthetic of the IRONFORM brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxiHK4wk3Ym9n8ka-TMc8PxYM5w9IKf_u8b5LpabwGm4SHAV9xhZ4dBWbY2NA_O97jDiRbqzmu7vx-2RjB1lW5TrZFWQiYuQRHYux7EqhjWph6h_KodIegkt3MDVNp6aRDQQefz_Fxz6tnn1TV1_5Zdl2SKNlYjrY8qDJGDmHQ4G_LLwXuG83cjEiM7YAH8b0NHQFoIGjcx1t0w8fhquwdg5tJKfc1eJicNcaVsKXJ54gsDLYV5lw2LsPRMWWv8fFcmgPVhjZWRA"/>
+<div class="absolute inset-0 bg-primary-container/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center p-8 text-center">
+<span class="font-headline-md text-white mb-6">ACHIEVEMENTS</span>
+<ul class="space-y-4 text-white font-label-caps tracking-widest">
+<li class="border-b border-white/20 pb-2">PRO BODYBUILDER</li>
+<li class="border-b border-white/20 pb-2">8+ YEARS ELITE COACHING</li>
+<li class="pb-2">POSTURE CORRECTION EXPERT</li>
+</ul>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary text-on-secondary font-label-caps text-[10px] px-2 py-1 tracking-widest uppercase">Performance Coach</span>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">add_box</span>
+</a>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">JADE MORGAN</h3>
+<p class="text-on-surface-variant font-body-md line-clamp-1">Expert in hypertrophy training and aesthetic physical transformation.</p>
+</div>
+</div>
+</div>
+<!-- Mobile Only Footer Link -->
+<div class="mt-8 md:hidden">
+<a class="text-primary-container font-headline-md text-headline-md flex items-center justify-center gap-2 border border-primary-container/20 py-4" href="#">
+          MEET ALL TRAINERS 
+          <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Bento Call to Action -->
+<section class="pb-section-padding px-margin-edge max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="md:col-span-2 bg-surface-container-high p-12 flex flex-col justify-end relative overflow-hidden group min-h-[400px]">
+<div class="absolute inset-0 opacity-20 grayscale transition-transform duration-1000 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Large wide cinematic shot of a luxury gym floor at night with intense red neon lighting and high-end equipment. The atmosphere is dark and exclusive, with a moody charcoal palette and reflections on the polished floor. The scene represents the elite, high-performance training floor of IRONFORM where champions are made." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW-992WPYvGNo9QKLAgMbfNaJf5mlUHX1Q-ZLQompAwJ0KQi1MdFJnFgbZNoOiQuG8HaljSTlIzSxqXVCp9G-W1L-HabFcB9SUlxEgwzrj4jNqOOkGdg3qiTa18FdiZJhiHZpTZnXTtW_bhhRf1xCQ6qJFjIHhk6h0JwTSVAX0Wo1xWsCNfct3n04LLwK-PhVY13Ar6DWHkU12_qnLFjD7yj7DuaziqgNohs6oAm7PC_vmXhTTktKXd3n1gdxWyQmVStx4eo1krg"/>
+</div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">READY TO TRANSFORM?</h2>
+<p class="text-on-surface-variant mb-8 max-w-lg">Work one-on-one with our experts to build a physique and mindset that stands the test of time.</p>
+<button class="bg-primary-container text-on-primary-container px-8 py-4 font-display-xl text-[24px] tracking-widest hover:scale-105 active:scale-95 transition-all">BOOK CONSULTATION</button>
+</div>
+</div>
+<div class="bg-secondary p-12 flex flex-col justify-between text-on-secondary">
+<span class="material-symbols-outlined text-[64px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<div>
+<h2 class="font-headline-md text-headline-md mb-2">ELITE STATUS</h2>
+<p class="font-body-md opacity-80">Our trainers only take a limited roster to ensure absolute focus on your individual performance journey.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#0A0A0A] w-full pt-section-padding pb-8 border-t border-white/5 font-body-md">
+<div class="max-w-container-max mx-auto px-margin-edge">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<!-- Brand Column -->
+<div class="flex flex-col gap-6">
+<img alt="IRONFORM" class="h-8 w-fit" src="https://lh3.googleusercontent.com/aida/ADBb0ui1sHF29DtWZXwWSW_8gHTzFoL6tq5Mzx7wNlU_GHpv8G00oQOBsLTUxPAp5v4Gxzb4K2l-SxCjkkCbSqC2q4FfOSpbOL10l7JpMft2rH3iFO-h1AERgVjp1SnD03Yh5qQ3XF-uq1TD6kW6CPMElDBkgPfBqmvtDM5Ti41zUo_XJZDMGk1RMbuyAPYSRvlPaVJaShpoYSGiQvIQqFznqQJ191e5EfZBY1NAcIv3B6uFXT4F-yrXYWmc1kY8sihz7iaJtjj5k3A"/>
+<p class="text-on-surface/70 italic font-body-lg">Train Hard. Live Strong.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center border border-white/10 hover:border-primary-container hover:text-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-white/10 hover:border-primary-container hover:text-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">videocam</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-white/10 hover:border-primary-container hover:text-primary-container transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+</div>
+</div>
+<!-- Quick Links Column -->
+<div>
+<h4 class="font-headline-md text-[24px] text-on-surface mb-6 uppercase tracking-wider">Quick Links</h4>
+<ul class="flex flex-col gap-3">
+<li class=""><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Home</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Programs</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Trainers</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Schedule</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Pricing</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<!-- Contact Info Column -->
+<div>
+<h4 class="font-headline-md text-[24px] text-on-surface mb-6 uppercase tracking-wider">Contact Info</h4>
+<ul class="flex flex-col gap-6">
+<li class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary-container">location_on</span>
+<span class="text-on-surface-variant">123 Performance Way, Los Angeles, CA</span>
+</li>
+<li class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-primary-container">call</span>
+<span class="text-on-surface-variant">+1 (800) IRONFORM</span>
+</li>
+<li class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-primary-container">mail</span>
+<span class="text-on-surface-variant">info@ironform.com</span>
+</li>
+<li class="">
+<a class="text-secondary font-bold text-[14px] uppercase tracking-[0.2em] flex items-center gap-2 hover:underline" href="#">
+              View on Google Maps <span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+</li>
+</ul>
+</div>
+<!-- Newsletter Column -->
+<div>
+<h4 class="font-headline-md text-[24px] text-on-surface mb-6 uppercase tracking-wider">Newsletter</h4>
+<p class="text-primary-container font-bold text-[12px] uppercase tracking-[0.2em] mb-6">Get Weekly Training Tips</p>
+<form class="flex flex-col gap-2">
+<input class="bg-surface-container-high border-none text-white px-4 py-4 text-[12px] tracking-widest placeholder:text-white/30 focus:ring-1 focus:ring-primary-container" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="bg-primary-container text-white font-headline-md text-[20px] py-4 hover:brightness-110 transition-all" type="submit">SUBSCRIBE</button>
+</form>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-[12px] text-white/30 uppercase tracking-widest">┬⌐ 2024 IRONFORM PERFORMANCE. UNCOMPROMISING EXCELLENCE.</p>
+<div class="flex gap-8 text-[12px] text-white/50 uppercase tracking-widest">
+<a class="hover:text-primary-container" href="#">Privacy</a>
+<a class="hover:text-primary-container" href="#">Terms</a>
+<a class="hover:text-primary-container" href="#">Contact</a>
+<a class="hover:text-primary-container" href="#">Careers</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
